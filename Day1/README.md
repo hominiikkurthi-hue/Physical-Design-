@@ -53,22 +53,9 @@ Unlike general-purpose processors, ASICs are designed for dedicated applications
 - AI accelerators
 - Digital signal processing units
 
-### Advantages of ASIC
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-26 at 1 44 48 PM" src="https://github.com/user-attachments/assets/6638c4b8-8f6f-4fcd-8436-e2f8e35e3d24" />
 
-- High performance for dedicated applications.
-- Lower power consumption when appropriately optimized.
-- Compact implementation.
-- Reduced system-level component count.
-- Can be optimized for area, power, and performance.
 
-### Limitations of ASIC
-
-- High initial development and manufacturing cost.
-- Longer design and verification cycle.
-- Design modifications after fabrication are difficult.
-- Requires specialized design tools and expertise.
-
----
 
 # 3. Introduction to QFN-48 Package, Chip, Pads, Core and Die
 
@@ -92,6 +79,9 @@ It is commonly used in compact electronic devices because of its small size and 
 - Provides electrical connections between the IC and PCB.
 - Exposed thermal pad may be provided for heat dissipation.
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-26 at 1 42 25 PM" src="https://github.com/user-attachments/assets/41e9e6b0-587c-48cf-b4a8-00f9b50028ea" />
+
+
 ## 3.2 Chip
 
 A chip is the integrated circuit containing the electronic components and functional blocks required to perform a specific operation.
@@ -110,7 +100,7 @@ They are used for:
 - Output signals.
 - Clock signals.
 
-## 3.4 Core
+## 3.4 Core Area
 
 The core is the main functional region of a digital ASIC.
 
@@ -124,7 +114,7 @@ The core includes:
 - Internal signal connections.
 - Clock-related structures.
 
-## 3.5 Die
+## 3.5 Die Area
 
 The die is the actual piece of semiconductor material containing the fabricated integrated circuit.
 
@@ -184,6 +174,8 @@ Clock circuits provide timing signals, while reset circuits initialize the syste
 - Improved communication between internal blocks.
 - Reduced interconnect complexity at the system level.
 - Potential power and cost optimization.
+
+
 
 ---
 
@@ -350,6 +342,9 @@ It contains information about:
 
 The final GDSII database is used in the semiconductor manufacturing process.
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-26 at 1 47 02 PM" src="https://github.com/user-attachments/assets/428d75a7-ae27-4a20-af3f-d156128428ff" />
+
+
 ---
 
 # 7. Introduction to OpenLANE
@@ -377,6 +372,9 @@ Its main purposes include:
 - Layout generation.
 
 ### 7.2 OpenLANE Architecture
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-26 at 1 49 41 PM" src="https://github.com/user-attachments/assets/05628418-d1fa-4b98-87f6-425baaa42dde" />
+
 
 OpenLANE integrates multiple tools, each responsible for a specific stage of the ASIC implementation flow.
 
