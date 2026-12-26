@@ -230,27 +230,14 @@ The RTL-to-GDSII flow is the process of converting a hardware description into a
 
 It consists of several stages.
 
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-26 at 1 47 02 PM" src="https://github.com/user-attachments/assets/428d75a7-ae27-4a20-af3f-d156128428ff" />
+
 ## 6.1 RTL Design
 
 RTL stands for Register Transfer Level.
 
 It describes the behavior and data flow of a digital circuit using hardware description languages such as Verilog and VHDL.
-
-Example:
-
-```verilog
-module and_gate (
-    input A,
-    input B,
-    output Y
-);
-
-assign Y = A & B;
-
-endmodule
-```
-
-The above RTL describes a simple AND gate.
 
 ## 6.2 Logic Synthesis
 
@@ -342,7 +329,6 @@ It contains information about:
 
 The final GDSII database is used in the semiconductor manufacturing process.
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-26 at 1 47 02 PM" src="https://github.com/user-attachments/assets/428d75a7-ae27-4a20-af3f-d156128428ff" />
 
 
 ---
@@ -422,6 +408,9 @@ The study of these designs helps understand how RTL descriptions, technology lib
 - Understanding the role of technology libraries.
 - Learning how different EDA tools interact within an implementation flow.
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/796fa546-067c-40fa-ae3a-d2074c568d57" />
+
+
 ---
 
 # 9. OpenLANE Directory Structure in Detail
@@ -449,6 +438,8 @@ To display detailed information:
 ```bash
 ls -ltr
 ```
+<img width="959" height="532" alt="day1 2 1" src="https://github.com/user-attachments/assets/c94066b6-0308-4add-b646-18af7425e01c" />
+
 
 ### 9.2 Important Directories and Files
 
@@ -597,20 +588,6 @@ set ::env(CLOCK_PERIOD) "5.000"
 
 The clock period is 5 ns.
 
-The corresponding target frequency is:
-
-\[
-f=\frac{1}{T}
-\]
-
-\[
-f=\frac{1}{5\times10^{-9}}
-\]
-
-\[
-f=200\text{ MHz}
-\]
-
 This is the target frequency corresponding to the specified clock period, not a measured operating frequency.
 
 **CLOCK_PORT**
@@ -622,6 +599,9 @@ Here, the clock port is `clk`.
 **CLOCK_NET**
 
 Specifies the clock network name used in the flow.
+
+<img width="959" height="539" alt="pdday1 3" src="https://github.com/user-attachments/assets/a04aa41e-120d-4614-af22-4100ea6bf227" />
+
 
 ---
 
@@ -638,6 +618,15 @@ From the OpenLANE project directory:
 ```
 
 This launches the interactive OpenLANE environment.
+
+**OpenLane Launch**
+
+<img width="955" height="538" alt="pdday1 1" src="https://github.com/user-attachments/assets/7d88c81e-2fd0-4432-a8fd-cd50857b0f83" />
+
+<img width="956" height="539" alt="pdday1 2" src="https://github.com/user-attachments/assets/e42fe47c-4f0f-4e33-9da1-8762141cb447" />
+
+
+
 
 ### Step 2: Load the Required Design
 
@@ -744,6 +733,10 @@ mergeLef.py : Merging LEFs
 ```
 
 The preparation output indicates that the design preparation stage reached its completion message.
+
+<img width="959" height="537" alt="pdday1 2 2" src="https://github.com/user-attachments/assets/8aff804d-9293-431d-91d3-0f0e07567c83" />
+
+
 
 ---
 
@@ -877,6 +870,9 @@ sky130_fd_sc_hd__nor2_2
 ```
 
 These statistics help understand the gate-level implementation of the RTL design.
+
+<img width="959" height="539" alt="pdday1 2 3syn" src="https://github.com/user-attachments/assets/d04a7d6b-2055-42a6-a2d7-9ed2e6959a1c" />
+
 
 ### 13.5 Why Synthesis Statistics Matter
 
@@ -1068,8 +1064,4 @@ This session provided a strong starting point for my hands-on learning journey i
 
 **Workshop:** Sky130 RTL-to-GDSII Physical Design Workshop
 
-**Day:** 01
 
-**Topic:** Inception of Open-Source EDA, OpenLANE and Sky130 PDK
-
-**Focus:** ASIC Fundamentals, Open-Source EDA, Design Preparation and Synthesis
